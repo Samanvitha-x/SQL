@@ -23,9 +23,3 @@ Examples use **MySQL 8.0+** unless noted.
 3. Execute the other scripts in numerical order.
 4. Change values and write your own variants.
 
-## Proof/link for a registration form
-After uploading these files to a **public** GitHub repository, use the repository URL as your SQL proof link.
-Repository suggested name: `SQL-Complete-Queries`.
-
-## Disclaimer
-This repository is a learning portfolio. Only claim skills you can explain and demonstrate.
